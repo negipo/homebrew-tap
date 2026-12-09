@@ -1,6 +1,6 @@
 cask "mdv" do
-  version "2026.12.06.1"
-  sha256 "10966f220487dd22c7588bfc076f6a97be7fbc38ac5600b57e9653edfed82690"
+  version "2026.12.09.1"
+  sha256 "54cfc4e60cb234060686625b269cffdaa22415b2e271a691b4479075e64b1f99"
 
   url "https://github.com/negipo/mdv/releases/download/v#{version}/mdv-#{version}-macos.dmg"
   name "mdv"
